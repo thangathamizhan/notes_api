@@ -8,7 +8,6 @@ try {
       console.log(`mongo connection done ${conn.connection.host}`)
 } catch (error) {
 
-    res.status(500).json({message:"server error"})
    console.log("error while connecting the db",error.message);
 
       
